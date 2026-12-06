@@ -1,7 +1,7 @@
 ### Hi, I'm Abhinav 👋
 
 I'm a master's student in **Astronomy & Astrophysics at IIST** (Indian Institute of Space Science and
-Technology), with a B.Tech in Computer Science and an IIT Madras B.S. in Data Science. I like problems
+Technology), with a keen interest in Data Science. I like problems
 where physics meets statistics: getting honest numbers, with honest error bars, out of real data.
 
 #### Physics & astrophysics
