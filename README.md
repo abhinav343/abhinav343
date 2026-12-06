@@ -27,4 +27,4 @@ and checks its numbers against published results or exact solutions wherever pos
 **Tools:** Python (NumPy, SciPy, pandas, Matplotlib, numba, statsmodels, iminuit, emcee) · Java · SQL ·
 JavaScript · IRAF · DS9 · HEASoft
 
-[LinkedIn](https://www.linkedin.com/in/abhinav-gupta-62361b24b) · ♟️ chess (~1800)
+🌐 [abhinav343.github.io](https://abhinav343.github.io) · [CV](https://abhinav343.github.io/assets/docs/Abhinav_Gupta_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/abhinav-gupta-62361b24b) · ♟️ chess (~1800)
